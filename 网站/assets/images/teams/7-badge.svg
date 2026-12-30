@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#122237"/><stop offset="1" stop-color="#070d16"/></linearGradient></defs>
+<path d="M300 28 L548 108 L514 386 Q300 574 86 386 L52 108 Z" fill="url(#g)" stroke="#ffb454" stroke-width="7"/>
+<path d="M300 70 L508 138 L480 370 Q300 532 120 370 L92 138 Z" fill="none" stroke="#ffb454" stroke-width="2" opacity="0.45"/>
+<text x="300" y="292" text-anchor="middle" font-family="monospace" font-size="138" font-weight="700" fill="#ffb454">100</text>
+<text x="300" y="352" text-anchor="middle" font-family="monospace" font-size="24" fill="#8fa6bd" letter-spacing="3">NON-OFFICIAL</text>
+<text x="300" y="392" text-anchor="middle" font-family="sans-serif" font-size="26" fill="#5f7891">示意队徽</text>
+</svg>
